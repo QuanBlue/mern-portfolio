@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/social-preview.png" alt="QuanBlue MERN Portfolio Banner" width="100%" />
+</p>
+
 <h1 align="center">
   <img src="./assets/favicon.png" alt="icon" width="200"></img>
   <br>
